@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("J-Myers-Atlast-TaskFlow")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e630de1f1b59f911777ac4b2ef3c75f9d5c83eba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc95c88da82ace9f77b0e86de4c12051abe66769")]
 [assembly: System.Reflection.AssemblyProductAttribute("J-Myers-Atlast-TaskFlow")]
 [assembly: System.Reflection.AssemblyTitleAttribute("J-Myers-Atlast-TaskFlow")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

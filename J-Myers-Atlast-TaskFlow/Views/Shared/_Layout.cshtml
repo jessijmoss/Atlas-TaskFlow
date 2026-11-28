@@ -26,6 +26,32 @@
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
                         </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Authorizations" asp-action="Index">Authorization Dashboard</a>
+                        </li>
+                    </ul>
+
+                    <!-- Sprint 6: Authenticated User Identity & Sign-In/Sign-Out Controls -->
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        @if (User.Identity != null && User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item me-3">
+                                <span class="badge bg-secondary py-2 px-3">
+                                    Signed in: @(User.FindFirst("DisplayName")?.Value ?? User.Identity.Name)
+                                </span>
+                            </li>
+                            <li class="nav-item">
+                                <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+                                    <button type="submit" class="btn btn-sm btn-outline-danger">Sign Out</button>
+                                </form>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="btn btn-sm btn-primary px-3" asp-controller="Account" asp-action="Login">Staff Sign In</a>
+                            </li>
+                        }
                     </ul>
                 </div>
             </div>
